@@ -1,0 +1,29 @@
+{
+  "title": "A Cross-Sectional Statistical Review of 1317 Cases of Spleen-Kidney Yang Deficiency Syndrome in Kidney System Disorders Based on TCM Syndrome Evolution Network and Metrology",
+  "upload_type": "dataset",
+  "description": "TCM Index structured review topic tcm-paper-syn2-0002-kidney-syndrome-transmission-spleen-n1317-e16ecf (domain=syndrome, N=1317). Aggregate-only bibliometric statistics; no patient-level data.",
+  "creators": [
+    {
+      "name": "TRANSCEND DATA LLC"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "traditional-chinese-medicine",
+    "syndrome",
+    "computational-tcm",
+    "bibliometrics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.57967/hf/12804",
+      "relation": "isPartOf",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25631330",
+      "relation": "isPartOf",
+      "scheme": "doi"
+    }
+  ]
+}

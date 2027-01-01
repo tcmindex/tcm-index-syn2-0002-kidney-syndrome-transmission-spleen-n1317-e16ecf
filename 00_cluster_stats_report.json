@@ -1,0 +1,354 @@
+{
+  "domain": "Syndrome",
+  "folder_name": "Syn2_0002_肾系病证__传变_脾肾阳虚证_N1317",
+  "dimension": "脏腑定位×传变靶证",
+  "draft_title": "基于中医证候演化网络与计量学的【肾系病证—传变_脾肾阳虚证】类1317个证候辨治规律横向统计综述",
+  "sample_size_N": 1317,
+  "top_core_symptoms": [
+    {
+      "symptom": "畏寒肢冷",
+      "freq": 151,
+      "pct": 11.5
+    },
+    {
+      "symptom": "神疲乏力，少气懒言",
+      "freq": 119,
+      "pct": 9.0
+    },
+    {
+      "symptom": "腰膝酸冷疼痛",
+      "freq": 111,
+      "pct": 8.4
+    },
+    {
+      "symptom": "畏寒肢冷，腰膝酸冷",
+      "freq": 99,
+      "pct": 7.5
+    },
+    {
+      "symptom": "腰膝酸软冷痛",
+      "freq": 81,
+      "pct": 6.2
+    },
+    {
+      "symptom": "脘腹冷痛，喜温喜按",
+      "freq": 67,
+      "pct": 5.1
+    },
+    {
+      "symptom": "畏寒肢冷，腰膝酸软冷痛",
+      "freq": 61,
+      "pct": 4.6
+    },
+    {
+      "symptom": "畏寒肢冷，腰膝酸冷疼痛",
+      "freq": 59,
+      "pct": 4.5
+    },
+    {
+      "symptom": "精神萎靡，面色㿠白",
+      "freq": 52,
+      "pct": 3.9
+    },
+    {
+      "symptom": "腰膝酸软，头晕耳鸣",
+      "freq": 47,
+      "pct": 3.6
+    },
+    {
+      "symptom": "畏寒肢冷，尤以下肢为甚",
+      "freq": 40,
+      "pct": 3.0
+    },
+    {
+      "symptom": "神疲乏力，气短懒言",
+      "freq": 39,
+      "pct": 3.0
+    }
+  ],
+  "top_formulas": [
+    {
+      "formula": "右归丸",
+      "freq": 419,
+      "pct": 31.8
+    },
+    {
+      "formula": "金匮肾气丸",
+      "freq": 239,
+      "pct": 18.1
+    },
+    {
+      "formula": "温经汤",
+      "freq": 105,
+      "pct": 8.0
+    },
+    {
+      "formula": "赞育丹",
+      "freq": 99,
+      "pct": 7.5
+    },
+    {
+      "formula": "附子理中丸",
+      "freq": 94,
+      "pct": 7.1
+    },
+    {
+      "formula": "真武汤",
+      "freq": 91,
+      "pct": 6.9
+    },
+    {
+      "formula": "归脾汤",
+      "freq": 85,
+      "pct": 6.5
+    },
+    {
+      "formula": "八珍汤",
+      "freq": 77,
+      "pct": 5.8
+    },
+    {
+      "formula": "暖肝煎",
+      "freq": 69,
+      "pct": 5.2
+    },
+    {
+      "formula": "龟鹿二仙胶",
+      "freq": 67,
+      "pct": 5.1
+    },
+    {
+      "formula": "理中丸",
+      "freq": 64,
+      "pct": 4.9
+    },
+    {
+      "formula": "少腹逐瘀汤",
+      "freq": 64,
+      "pct": 4.9
+    }
+  ],
+  "top_herbs": [
+    {
+      "herb": "熟地黄",
+      "freq": 773,
+      "pct": 58.7
+    },
+    {
+      "herb": "肉桂",
+      "freq": 642,
+      "pct": 48.7
+    },
+    {
+      "herb": "附子",
+      "freq": 623,
+      "pct": 47.3
+    },
+    {
+      "herb": "山茱萸",
+      "freq": 558,
+      "pct": 42.4
+    },
+    {
+      "herb": "枸杞子",
+      "freq": 536,
+      "pct": 40.7
+    },
+    {
+      "herb": "杜仲",
+      "freq": 528,
+      "pct": 40.1
+    },
+    {
+      "herb": "山药",
+      "freq": 515,
+      "pct": 39.1
+    },
+    {
+      "herb": "白术",
+      "freq": 512,
+      "pct": 38.9
+    },
+    {
+      "herb": "当归",
+      "freq": 509,
+      "pct": 38.6
+    },
+    {
+      "herb": "菟丝子",
+      "freq": 454,
+      "pct": 34.5
+    },
+    {
+      "herb": "茯苓",
+      "freq": 412,
+      "pct": 31.3
+    },
+    {
+      "herb": "黄芪",
+      "freq": 362,
+      "pct": 27.5
+    },
+    {
+      "herb": "党参",
+      "freq": 351,
+      "pct": 26.7
+    },
+    {
+      "herb": "鹿角胶",
+      "freq": 318,
+      "pct": 24.1
+    },
+    {
+      "herb": "白芍",
+      "freq": 299,
+      "pct": 22.7
+    }
+  ],
+  "top_transmission_targets": [
+    {
+      "target_syndrome": "脾肾阳虚证",
+      "freq": 1317,
+      "pct": 100.0
+    },
+    {
+      "target_syndrome": "肾阴阳两虚证",
+      "freq": 191,
+      "pct": 14.5
+    },
+    {
+      "target_syndrome": "气血两虚证",
+      "freq": 145,
+      "pct": 11.0
+    },
+    {
+      "target_syndrome": "心肾阳虚证",
+      "freq": 141,
+      "pct": 10.7
+    },
+    {
+      "target_syndrome": "阴阳两虚证",
+      "freq": 130,
+      "pct": 9.9
+    },
+    {
+      "target_syndrome": "寒凝血瘀证",
+      "freq": 118,
+      "pct": 9.0
+    },
+    {
+      "target_syndrome": "肾虚血瘀证",
+      "freq": 107,
+      "pct": 8.1
+    },
+    {
+      "target_syndrome": "气虚血瘀证",
+      "freq": 80,
+      "pct": 6.1
+    },
+    {
+      "target_syndrome": "气阴两虚证",
+      "freq": 76,
+      "pct": 5.8
+    },
+    {
+      "target_syndrome": "心肾不交证",
+      "freq": 70,
+      "pct": 5.3
+    }
+  ],
+  "top_confounding_syndromes": [
+    {
+      "syndrome": "脾肾阳虚证",
+      "freq": 326,
+      "pct": 24.8
+    },
+    {
+      "syndrome": "气血两虚证",
+      "freq": 158,
+      "pct": 12.0
+    },
+    {
+      "syndrome": "肾阳虚证",
+      "freq": 147,
+      "pct": 11.2
+    },
+    {
+      "syndrome": "寒湿困脾证",
+      "freq": 140,
+      "pct": 10.6
+    },
+    {
+      "syndrome": "肾气不固证",
+      "freq": 119,
+      "pct": 9.0
+    },
+    {
+      "syndrome": "肾气虚证",
+      "freq": 106,
+      "pct": 8.0
+    },
+    {
+      "syndrome": "肝肾阴虚证",
+      "freq": 93,
+      "pct": 7.1
+    },
+    {
+      "syndrome": "心肾不交证",
+      "freq": 91,
+      "pct": 6.9
+    }
+  ],
+  "top_acupoints": [
+    {
+      "acupoint": "关元",
+      "freq": 1849,
+      "pct": 140.4
+    },
+    {
+      "acupoint": "肾俞",
+      "freq": 1834,
+      "pct": 139.3
+    },
+    {
+      "acupoint": "足三里",
+      "freq": 1371,
+      "pct": 104.1
+    },
+    {
+      "acupoint": "命门",
+      "freq": 1319,
+      "pct": 100.2
+    },
+    {
+      "acupoint": "气海",
+      "freq": 1245,
+      "pct": 94.5
+    },
+    {
+      "acupoint": "三阴交",
+      "freq": 1173,
+      "pct": 89.1
+    },
+    {
+      "acupoint": "涌泉",
+      "freq": 1125,
+      "pct": 85.4
+    },
+    {
+      "acupoint": "神阙",
+      "freq": 922,
+      "pct": 70.0
+    },
+    {
+      "acupoint": "脾俞",
+      "freq": 852,
+      "pct": 64.7
+    },
+    {
+      "acupoint": "中脘",
+      "freq": 657,
+      "pct": 49.9
+    }
+  ]
+}

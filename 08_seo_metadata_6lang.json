@@ -1,0 +1,117 @@
+{
+  "cluster_id": "Syn2_0002_肾系病证__传变_脾肾阳虚证_N1317",
+  "domain": "Syndrome",
+  "sample_size_N": 1317,
+  "supported_languages": [
+    "zh-CN",
+    "zh-TW",
+    "en",
+    "ja",
+    "fr",
+    "es"
+  ],
+  "locales": {
+    "zh-CN": {
+      "seo_title": "肾系病证传变脾肾阳虚证1317例辨治规律横向统计综述与配伍规律解析",
+      "seo_description": "基于1317例肾系病证传变脾肾阳虚证统计综述：核心症状畏寒肢冷（11.5%），高频方剂右归丸（31.8%）、金匮肾气丸（18.1%），核心药材熟地黄（58.7%）、肉桂（48.7%）、附子（47.3%），传变靶证以肾阴阳两虚（14.5%）、气血两虚（11.0%）为主，为临床辨治提供循证依据。",
+      "seo_keywords": [
+        "肾系病证传变脾肾阳虚证",
+        "右归丸配伍规律",
+        "熟地黄肉桂附子药对",
+        "证候演化网络计量学",
+        "肾阴阳两虚传变靶证",
+        "1317例横向统计综述",
+        "畏寒肢冷腰膝酸冷",
+        "中医证候辨治规律"
+      ],
+      "paper_title": "基于中医证候演化网络与计量学的肾系病证传变脾肾阳虚证1317例辨治规律横向统计综述",
+      "summary": "本数据集基于1317例肾系病证传变脾肾阳虚证的临床病例，采用多维正交分组与计量学方法进行横向统计综述。核心症状以畏寒肢冷（11.5%）、神疲乏力少气懒言（9.0%）、腰膝酸冷疼痛（8.4%）最为突出；方剂以右归丸（31.8%）、金匮肾气丸（18.1%）为主流选择；药材频次前三为熟地黄（58.7%）、肉桂（48.7%）、附子（47.3%），体现温阳滋阴并用的配伍特征。传变靶证分析显示肾阴阳两虚证（14.5%）、气血两虚证（11.0%）、心肾阳虚证（10.7%）为主要演化方向。针灸以关元（140.4%）、肾俞（139.3%）使用频次最高，为脾肾阳虚证的综合辨治提供了循证数据支撑。",
+      "methodology_note": "采用脏腑定位×传变靶证二维正交分组框架，对1317例病例按症状、方剂、药材、传变靶证、兼夹证及针灸穴位六个维度进行频次统计与占比分析，运用证候演化网络模型量化证型间传变路径权重，结合计量学方法评估配伍规律显著性，确保统计结果客观可重复。"
+    },
+    "zh-TW": {
+      "seo_title": "腎系病證傳變脾腎陽虛證1317例辨治規律橫向統計綜述與配伍規律解析",
+      "seo_description": "基於1317例腎系病證傳變脾腎陽虛證統計綜述：核心症狀畏寒肢冷（11.5%），高頻方劑右歸丸（31.8%）、金匱腎氣丸（18.1%），核心藥材熟地黃（58.7%）、肉桂（48.7%）、附子（47.3%），傳變靶證以腎陰陽兩虛（14.5%）、氣血兩虛（11.0%）為主，為臨床辨治提供循證依據。",
+      "seo_keywords": [
+        "腎系病證傳變脾腎陽虛證",
+        "右歸丸配伍規律",
+        "熟地黃肉桂附子藥對",
+        "證候演化網路計量學",
+        "腎陰陽兩虛傳變靶證",
+        "1317例橫向統計綜述",
+        "畏寒肢冷腰膝酸冷",
+        "中醫證候辨治規律"
+      ],
+      "paper_title": "基於中醫證候演化網路與計量學的腎系病證傳變脾腎陽虛證1317例辨治規律橫向統計綜述",
+      "summary": "本資料集基於1317例腎系病證傳變脾腎陽虛證的臨床病例，採用多維正交分組與計量學方法進行橫向統計綜述。核心症狀以畏寒肢冷（11.5%）、神疲乏力少氣懶言（9.0%）、腰膝酸冷疼痛（8.4%）最為突出；方劑以右歸丸（31.8%）、金匱腎氣丸（18.1%）為主流選擇；藥材頻次前三為熟地黃（58.7%）、肉桂（48.7%）、附子（47.3%），體現溫陽滋陰並用的配伍特徵。傳變靶證分析顯示腎陰陽兩虛證（14.5%）、氣血兩虛證（11.0%）、心腎陽虛證（10.7%）為主要演化方向。針灸以關元（140.4%）、腎俞（139.3%）使用頻次最高，為脾腎陽虛證的綜合辨治提供了循證資料支撐。",
+      "methodology_note": "採用臟腑定位×傳變靶證二維正交分組框架，對1317例病例按症狀、方劑、藥材、傳變靶證、兼夾證及針灸穴位六個維度進行頻次統計與佔比分析，運用證候演化網路模型量化證型間傳變路徑權重，結合計量學方法評估配伍規律顯著性，確保統計結果客觀可重複。"
+    },
+    "en": {
+      "seo_title": "Kidney Syndrome Transmission Spleen-Kidney Yang Deficiency N=1317",
+      "seo_description": "1317-case review: Yougui Wan (31.8%) top formula; Shu Dihuang (58.7%), Fuzi (47.3%) lead herbs; Kidney Yin-Yang deficiency (14.5%) main transmission target; Guanyuan, Shenshu top acupoints.",
+      "seo_keywords": [
+        "spleen-kidney yang deficiency",
+        "TCM syndrome transmission",
+        "Yougui Wan formula statistics",
+        "Shu Dihuang Fuzi Rou Gui",
+        "kidney yin-yang dual deficiency",
+        "TCM syndrome evolution network",
+        "1317 case statistical review",
+        "acupoint frequency analysis"
+      ],
+      "paper_title": "A Cross-Sectional Statistical Review of 1317 Cases of Spleen-Kidney Yang Deficiency Syndrome in Kidney System Disorders Based on TCM Syndrome Evolution Network and Metrology",
+      "summary": "This dataset presents a cross-sectional statistical review of 1317 clinical cases of Spleen-Kidney Yang Deficiency Syndrome within kidney system disorders. Core symptoms include aversion to cold with cold limbs (11.5%), fatigue and shortness of breath (9.0%), and sore cold pain in lumbar and knee regions (8.4%). Yougui Wan (31.8%) and Jin Gui Shen Qi Wan (18.1%) are the predominant formulas. Shu Dihuang (58.7%), Rou Gui (48.7%), and Fuzi (47.3%) are the most frequently used herbs, reflecting a warming-yang and nourishing-yin combined approach. Transmission analysis identifies Kidney Yin-Yang Dual Deficiency (14.5%) and Qi-Blood Dual Deficiency (11.0%) as primary evolution targets. Guanyuan (140.4%) and Shenshu (139.3%) rank highest in acupuncture utilization.",
+      "methodology_note": "A two-dimensional orthogonal grouping framework (zang-fu localization × transmission target syndrome) was applied to 1317 cases across six dimensions: symptoms, formulas, herbs, transmission targets, confounding syndromes, and acupoints. Frequency statistics, percentage analysis, and syndrome evolution network modeling were employed to quantify transmission pathway weights and assess prescription pattern significance."
+    },
+    "ja": {
+      "seo_title": "腎系病証から脾腎陽虚証への伝変1317例統計レビューと配伍規律",
+      "seo_description": "1317例の腎系病証伝変脾腎陽虚証統計レビュー：畏寒肢冷（11.5%）が核心症状、右帰丸（31.8%）、金匱腎気丸（18.1%）が高頻方剤、熟地黄（58.7%）、肉桂（48.7%）、附子（47.3%）が主要薬材、腎陰陽両虚証（14.5%）が主要伝変先、関元・腎兪が高頻穴位。",
+      "seo_keywords": [
+        "脾腎陽虚証",
+        "腎系病証伝変",
+        "右帰丸配伍規律",
+        "熟地黄肉桂附子",
+        "証候演化ネットワーク",
+        "腎陰陽両虚証",
+        "計量学統計レビュー",
+        "鍼灸頻度分析"
+      ],
+      "paper_title": "中医証候演化ネットワークと計量学に基づく腎系病証伝変脾腎陽虚証1317例の辨治規律横断統計レビュー",
+      "summary": "本データセットは、腎系病証から脾腎陽虚証への伝変に関する1317例の臨床症例を対象に、多次元直交分類と計量学的手法を用いた横断統計レビューである。核心症状は畏寒肢冷（11.5%）、神疲乏力（9.0%）、腰膝酸冷疼痛（8.4%）が上位を占める。方剤は右帰丸（31.8%）、金匱腎気丸（18.1%）が主流であり、薬材では熟地黄（58.7%）、肉桂（48.7%）、附子（47.3%）が最多で、温陽と滋陰を併用する配伍特徴を示した。伝変先としては腎陰陽両虚証（14.5%）、気血両虚証（11.0%）、心腎陽虚証（10.7%）が主要方向であり、鍼灸では関元（140.4%）、腎兪（139.3%）の使用頻度が最も高かった。",
+      "methodology_note": "臓腑定位×伝変標的証の二次元直交分類フレームワークを用い、1317例を症状・方剤・薬材・伝変標的証・兼夾証・鍼灸穴位の6次元で頻度統計と占有率分析を実施。証候演化ネットワークモデルにより証型間伝変経路の重みを定量化し、計量学的手法で配伍規律の有意性を評価した。"
+    },
+    "fr": {
+      "seo_title": "Déficit Yang Spléno-Rénal N=1317 : Revue Statistique MTC",
+      "seo_description": "1317 cas : Yougui Wan (31,8%) formule principale ; Shu Dihuang (58,7%), Fuzi (47,3%) plantes clés ; déficit Yin-Yang rénal (14,5%) transmission majeure ; Guanyuan, Shenshu acupoints dominants.",
+      "seo_keywords": [
+        "déficit yang spléno-rénal",
+        "transmission syndromes MTC",
+        "formule Yougui Wan statistiques",
+        "Shu Dihuang Fuzi Rou Gui",
+        "déficit yin-yang rénal",
+        "réseau évolution syndromes",
+        "revue statistique 1317 cas",
+        "analyse fréquence acupoints"
+      ],
+      "paper_title": "Revue statistique transversale de 1317 cas de déficit yang spléno-rénal dans les syndromes du système rénal basée sur le réseau d'évolution des syndromes et la métrologie en MTC",
+      "summary": "Cet ensemble de données présente une revue statistique transversale de 1317 cas cliniques de déficit yang spléno-rénal dans les syndromes du système rénal. Les symptômes cardinaux incluent la frilosité avec extrémités froides (11,5%), la fatigue avec essoufflement (9,0%) et les douleurs lombaires froides (8,4%). Yougui Wan (31,8%) et Jin Gui Shen Qi Wan (18,1%) sont les formules prédominantes. Shu Dihuang (58,7%), Rou Gui (48,7%) et Fuzi (47,3%) sont les plantes les plus utilisées, reflétant une approche combinée de réchauffement du yang et de nourrissage du yin. L'analyse de transmission identifie le déficit yin-yang rénal (14,5%) et le déficit qi-sang (11,0%) comme cibles évolutives principales. Guanyuan (140,4%) et Shenshu (139,3%) présentent les fréquences d'acupuncture les plus élevées.",
+      "methodology_note": "Un cadre de classification orthogonale bidimensionnelle (localisation zang-fu × syndrome cible de transmission) a été appliqué à 1317 cas selon six dimensions : symptômes, formules, plantes, cibles de transmission, syndromes confusionnels et acupoints. Des statistiques de fréquence, analyses de pourcentage et modélisation par réseau d'évolution des syndromes ont été employés pour quantifier les poids des voies de transmission et évaluer la significativité des patterns de prescription."
+    },
+    "es": {
+      "seo_title": "Déficit Yang Bazo-Riñón N=1317: Revisión Estadística MTC",
+      "seo_description": "1317 casos: Yougui Wan (31,8%) fórmula principal; Shu Dihuang (58,7%), Fuzi (47,3%) hierbas clave; déficit Yin-Yang renal (14,5%) transmisión principal; Guanyuan, Shenshu acupuntos dominantes.",
+      "seo_keywords": [
+        "déficit yang bazo-riñón",
+        "transmisión síndromes MTC",
+        "fórmula Yougui Wan estadísticas",
+        "Shu Dihuang Fuzi Rou Gui",
+        "déficit yin-yang renal",
+        "red evolución síndromes",
+        "revisión estadística 1317 casos",
+        "análisis frecuencia acupuntos"
+      ],
+      "paper_title": "Revisión estadística transversal de 1317 casos de déficit yang de bazo y riñón en síndromes del sistema renal basada en la red de evolución de síndromes y la metrología en MTC",
+      "summary": "Este conjunto de datos presenta una revisión estadística transversal de 1317 casos clínicos de déficit yang de bazo y riñón en síndromes del sistema renal. Los síntomas cardinales incluyen aversión al frío con extremidades frías (11,5%), fatiga con disnea (9,0%) y dolor lumbar frío (8,4%). Yougui Wan (31,8%) y Jin Gui Shen Qi Wan (18,1%) son las fórmulas predominantes. Shu Dihuang (58,7%), Rou Gui (48,7%) y Fuzi (47,3%) son las hierbas más utilizadas, reflejando un enfoque combinado de calentamiento del yang y nutrición del yin. El análisis de transmisión identifica el déficit yin-yang renal (14,5%) y el déficit qi-sangre (11,0%) como objetivos evolutivos principales. Guanyuan (140,4%) y Shenshu (139,3%) presentan las frecuencias de acupuntura más altas.",
+      "methodology_note": "Se aplicó un marco de clasificación ortogonal bidimensional (localización zang-fu × síndrome objetivo de transmisión) a 1317 casos en seis dimensiones: síntomas, fórmulas, hierbas, objetivos de transmisión, síndromes confusionales y acupuntos. Se emplearon estadísticas de frecuencia, análisis porcentual y modelización mediante red de evolución de síndromes para cuantificar los pesos de las vías de transmisión y evaluar la significancia de los patrones de prescripción."
+    }
+  }
+}
